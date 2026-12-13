@@ -3564,6 +3564,20 @@
         "bitmask",
         "bitset",
         "binary",
+        "bit shift",
+        "&",
+        "|",
+        "^",
+        "~",
+        "<<",
+        ">>",
+        "OR",
+        "AND",
+        "XOR",
+        "NOT",
+        "export_flags",
+        "enum flags",
+        "collision mask",
         ""
       ],
       "archived": false,
@@ -3640,6 +3654,36 @@
       "subject_tags": [],
       "search": [
         "bound checks",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "call_deferred",
+      "title": "call_deferred() / set_deferred()",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "call_deferred() / set_deferred()",
+        "physics",
+        "call_deferred",
+        "set_deferred",
+        "deferred",
+        "flushing queries",
+        "main loop",
         ""
       ],
       "archived": false,
@@ -4587,6 +4631,62 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "event_bus",
+      "title": "event bus",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "event bus",
+        "global",
+        "autoload",
+        "singleton",
+        "signal bus",
+        "events",
+        "observer",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "explicit_coercion",
+      "title": "explicit type coercion",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "explicit type coercion",
+        "conversion",
+        "as",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "expression",
       "title": "expressions",
       "description": "",
@@ -5349,6 +5449,69 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "globals",
+      "title": "globals",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "globals",
+        "global",
+        "global variable",
+        "autoload",
+        "singleton",
+        "static",
+        "class_name",
+        "access",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "groups",
+      "title": "groups",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "groups",
+        "node groups",
+        "scene groups",
+        "global groups",
+        "tags",
+        "add_to_group",
+        "get_nodes_in_group",
+        "call_group",
+        "is_in_group",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "hexadecimal",
       "title": "hexadecimal",
       "description": "",
@@ -5530,6 +5693,32 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "integrated_development_environment",
+      "title": "integrated development environment (ide)",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "integrated development environment (ide)",
+        "editor",
+        "ide",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "interface_api",
       "title": "interface",
       "description": "",
@@ -5680,6 +5869,32 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "keyword_self",
+      "title": "self keyword",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "self keyword",
+        "this",
+        "get_node",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "kill_plane",
       "title": "kill plane",
       "description": "",
@@ -5807,6 +6022,43 @@
         "map design",
         "environment",
         "level designer",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "license",
+      "title": "licenses",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "licenses",
+        "legal",
+        "rights",
+        "copyright",
+        "license",
+        "open source",
+        "OSI",
+        "free software",
+        "source available",
+        "Creative Commons",
+        "CC0",
+        "attribution",
+        "moral rights",
+        "author's rights",
         ""
       ],
       "archived": false,
@@ -5966,6 +6218,34 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "metaprogramming",
+      "title": "metaprogramming",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "metaprogramming",
+        "reflection",
+        "introspection",
+        "macro",
+        "template",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "method",
       "title": "method, member function",
       "description": "",
@@ -6117,6 +6397,61 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "normalizing_vectors",
+      "title": "normalizing (vectors)",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "normalizing (vectors)",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "nullable_value",
+      "title": "nullable value",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "nullable value",
+        "null",
+        "nullable",
+        "non-nullable",
+        "default value",
+        "Variant",
+        "optional",
+        "Result",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "object",
       "title": "object",
       "description": "",
@@ -6159,6 +6494,35 @@
       "search": [
         "object-oriented programming",
         "oop",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "onready",
+      "title": "@onready",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "@onready",
+        "onready",
+        "ready",
+        "_ready",
+        "get_node",
+        "annotation",
         ""
       ],
       "archived": false,
@@ -6213,6 +6577,36 @@
         "math",
         "mathematics",
         "operations",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "owner",
+      "title": "owner",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "owner",
+        "scene root",
+        "root node",
+        "PackedScene",
+        "pack",
+        "get_parent",
+        "saving scenes",
         ""
       ],
       "archived": false,
@@ -6296,6 +6690,38 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "parametric",
+      "title": "parametric function",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "parametric function",
+        "curve",
+        "equation",
+        "parametric",
+        "parametric equation",
+        "parameter",
+        "path",
+        "spiral",
+        "circle",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "particle_system",
       "title": "particle system",
       "description": "",
@@ -6319,6 +6745,36 @@
         "energy",
         "smoke",
         "trails",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "passing_by_reference_vs_passing_by_value",
+      "title": "passing by reference or value",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "passing by reference or value",
+        "memory",
+        "offset",
+        "address",
+        "copy",
+        "duplicate",
+        "copy on write",
         ""
       ],
       "archived": false,
@@ -6681,6 +7137,33 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "reference",
+      "title": "reference",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "reference",
+        "memory",
+        "offset",
+        "address",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "reference_counting",
       "title": "reference counting",
       "description": "",
@@ -6699,6 +7182,64 @@
       "search": [
         "reference counting",
         "memory management",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "regex",
+      "title": "regular expression (regexp)",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "regular expression (regexp)",
+        "regex",
+        "regexp",
+        "search",
+        "pattern",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "reset_animation",
+      "title": "reset animation",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "reset animation",
+        "RESET",
+        "reset track",
+        "AnimationPlayer",
+        "reset on save",
+        "default values",
+        "keyframe",
         ""
       ],
       "archived": false,
@@ -6822,6 +7363,30 @@
       "subject_tags": [],
       "search": [
         "scene tree",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "scene_unique_nodes",
+      "title": "scene unique nodes",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "scene unique nodes",
         ""
       ],
       "archived": false,
@@ -7024,7 +7589,30 @@
         "design pattern",
         "programming pattern",
         "pattern",
-        "autoload",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "sorting_algorithms",
+      "title": "sorting algorithms",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "sorting algorithms",
         ""
       ],
       "archived": false,
@@ -7212,6 +7800,32 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "structured_programming",
+      "title": "structured programming",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "structured programming",
+        "paradigm",
+        "goto",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "stylebox",
       "title": "stylebox",
       "description": "",
@@ -7339,6 +7953,32 @@
         "pixel",
         "texture",
         "graphics",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "text_templates",
+      "title": "text templates",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "text templates",
+        "format",
+        "strings",
         ""
       ],
       "archived": false,
@@ -7734,6 +8374,35 @@
       "isYoutubeShort": false
     },
     {
+      "slug": "variant",
+      "title": "variant type",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "variant type",
+        "Variant",
+        "untyped",
+        "any type",
+        "dynamic typing",
+        "null",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
       "slug": "vector",
       "title": "vector",
       "description": "",
@@ -7855,8 +8524,14 @@
       "search": [
         "abstract base class (or virtual base class)",
         "abstract class",
-        "abstract function",
+        "abstract base class",
+        "virtual base class",
+        "base class",
+        "interface",
+        "@abstract",
         "abstract method",
+        "abstract function",
+        "abstract inner class",
         ""
       ],
       "archived": false,
@@ -7881,6 +8556,38 @@
       "subject_tags": [],
       "search": [
         "void (function)",
+        ""
+      ],
+      "archived": false,
+      "isGlossaryEntry": true,
+      "isYoutubeShort": false
+    },
+    {
+      "slug": "warnings",
+      "title": "warnings",
+      "description": "",
+      "entry_type": "learning_resource",
+      "format": [
+        "glossary"
+      ],
+      "tool_version": [
+        "krita",
+        "godot_4",
+        "godot_3"
+      ],
+      "game_space": [],
+      "game_genre": [],
+      "subject_tags": [],
+      "search": [
+        "warnings",
+        "error",
+        "warning",
+        "warning_ignore",
+        "NARROWING_CONVERSION",
+        "SHADOWED_VARIABLE",
+        "UNUSED_VARIABLE",
+        "UNUSED_PARAMETER",
+        "ignore warning",
         ""
       ],
       "archived": false,
@@ -7916,6 +8623,6 @@
   ],
   "metadata": {
     "version": 1,
-    "generatedAt": "2026-11-11T17:32:22.215Z"
+    "generatedAt": "2026-12-13T11:22:55.486Z"
   }
 }

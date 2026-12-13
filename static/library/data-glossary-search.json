@@ -137,6 +137,20 @@
         "bitmask",
         "bitset",
         "binary",
+        "bit shift",
+        "&",
+        "|",
+        "^",
+        "~",
+        "<<",
+        ">>",
+        "OR",
+        "AND",
+        "XOR",
+        "NOT",
+        "export_flags",
+        "enum flags",
+        "collision mask",
         ""
       ]
     },
@@ -162,6 +176,19 @@
       "slug": "bound_check",
       "terms": [
         "bound checks",
+        ""
+      ]
+    },
+    {
+      "slug": "call_deferred",
+      "terms": [
+        "call_deferred() / set_deferred()",
+        "physics",
+        "call_deferred",
+        "set_deferred",
+        "deferred",
+        "flushing queries",
+        "main loop",
         ""
       ]
     },
@@ -477,6 +504,28 @@
       ]
     },
     {
+      "slug": "event_bus",
+      "terms": [
+        "event bus",
+        "global",
+        "autoload",
+        "singleton",
+        "signal bus",
+        "events",
+        "observer",
+        ""
+      ]
+    },
+    {
+      "slug": "explicit_coercion",
+      "terms": [
+        "explicit type coercion",
+        "conversion",
+        "as",
+        ""
+      ]
+    },
+    {
       "slug": "expression",
       "terms": [
         "expressions",
@@ -729,6 +778,35 @@
       ]
     },
     {
+      "slug": "globals",
+      "terms": [
+        "globals",
+        "global",
+        "global variable",
+        "autoload",
+        "singleton",
+        "static",
+        "class_name",
+        "access",
+        ""
+      ]
+    },
+    {
+      "slug": "groups",
+      "terms": [
+        "groups",
+        "node groups",
+        "scene groups",
+        "global groups",
+        "tags",
+        "add_to_group",
+        "get_nodes_in_group",
+        "call_group",
+        "is_in_group",
+        ""
+      ]
+    },
+    {
       "slug": "hexadecimal",
       "terms": [
         "hexadecimal",
@@ -791,6 +869,15 @@
       ]
     },
     {
+      "slug": "integrated_development_environment",
+      "terms": [
+        "integrated development environment (ide)",
+        "editor",
+        "ide",
+        ""
+      ]
+    },
+    {
       "slug": "interface_api",
       "terms": [
         "interface",
@@ -835,6 +922,15 @@
         "await",
         "coroutine",
         "pause",
+        ""
+      ]
+    },
+    {
+      "slug": "keyword_self",
+      "terms": [
+        "self keyword",
+        "this",
+        "get_node",
         ""
       ]
     },
@@ -884,6 +980,26 @@
         "map design",
         "environment",
         "level designer",
+        ""
+      ]
+    },
+    {
+      "slug": "license",
+      "terms": [
+        "licenses",
+        "legal",
+        "rights",
+        "copyright",
+        "license",
+        "open source",
+        "OSI",
+        "free software",
+        "source available",
+        "Creative Commons",
+        "CC0",
+        "attribution",
+        "moral rights",
+        "author's rights",
         ""
       ]
     },
@@ -938,6 +1054,17 @@
       ]
     },
     {
+      "slug": "metaprogramming",
+      "terms": [
+        "metaprogramming",
+        "reflection",
+        "introspection",
+        "macro",
+        "template",
+        ""
+      ]
+    },
+    {
       "slug": "method",
       "terms": [
         "method, member function",
@@ -987,6 +1114,27 @@
       ]
     },
     {
+      "slug": "normalizing_vectors",
+      "terms": [
+        "normalizing (vectors)",
+        ""
+      ]
+    },
+    {
+      "slug": "nullable_value",
+      "terms": [
+        "nullable value",
+        "null",
+        "nullable",
+        "non-nullable",
+        "default value",
+        "Variant",
+        "optional",
+        "Result",
+        ""
+      ]
+    },
+    {
       "slug": "object",
       "terms": [
         "object",
@@ -998,6 +1146,18 @@
       "terms": [
         "object-oriented programming",
         "oop",
+        ""
+      ]
+    },
+    {
+      "slug": "onready",
+      "terms": [
+        "@onready",
+        "onready",
+        "ready",
+        "_ready",
+        "get_node",
+        "annotation",
         ""
       ]
     },
@@ -1018,6 +1178,19 @@
         "math",
         "mathematics",
         "operations",
+        ""
+      ]
+    },
+    {
+      "slug": "owner",
+      "terms": [
+        "owner",
+        "scene root",
+        "root node",
+        "PackedScene",
+        "pack",
+        "get_parent",
+        "saving scenes",
         ""
       ]
     },
@@ -1047,6 +1220,21 @@
       ]
     },
     {
+      "slug": "parametric",
+      "terms": [
+        "parametric function",
+        "curve",
+        "equation",
+        "parametric",
+        "parametric equation",
+        "parameter",
+        "path",
+        "spiral",
+        "circle",
+        ""
+      ]
+    },
+    {
       "slug": "particle_system",
       "terms": [
         "particle system",
@@ -1056,6 +1244,19 @@
         "energy",
         "smoke",
         "trails",
+        ""
+      ]
+    },
+    {
+      "slug": "passing_by_reference_vs_passing_by_value",
+      "terms": [
+        "passing by reference or value",
+        "memory",
+        "offset",
+        "address",
+        "copy",
+        "duplicate",
+        "copy on write",
         ""
       ]
     },
@@ -1177,10 +1378,44 @@
       ]
     },
     {
+      "slug": "reference",
+      "terms": [
+        "reference",
+        "memory",
+        "offset",
+        "address",
+        ""
+      ]
+    },
+    {
       "slug": "reference_counting",
       "terms": [
         "reference counting",
         "memory management",
+        ""
+      ]
+    },
+    {
+      "slug": "regex",
+      "terms": [
+        "regular expression (regexp)",
+        "regex",
+        "regexp",
+        "search",
+        "pattern",
+        ""
+      ]
+    },
+    {
+      "slug": "reset_animation",
+      "terms": [
+        "reset animation",
+        "RESET",
+        "reset track",
+        "AnimationPlayer",
+        "reset on save",
+        "default values",
+        "keyframe",
         ""
       ]
     },
@@ -1219,6 +1454,13 @@
       "slug": "scene_tree",
       "terms": [
         "scene tree",
+        ""
+      ]
+    },
+    {
+      "slug": "scene_unique_nodes",
+      "terms": [
+        "scene unique nodes",
         ""
       ]
     },
@@ -1285,7 +1527,13 @@
         "design pattern",
         "programming pattern",
         "pattern",
-        "autoload",
+        ""
+      ]
+    },
+    {
+      "slug": "sorting_algorithms",
+      "terms": [
+        "sorting algorithms",
         ""
       ]
     },
@@ -1351,6 +1599,15 @@
       ]
     },
     {
+      "slug": "structured_programming",
+      "terms": [
+        "structured programming",
+        "paradigm",
+        "goto",
+        ""
+      ]
+    },
+    {
       "slug": "stylebox",
       "terms": [
         "stylebox",
@@ -1396,6 +1653,15 @@
         "pixel",
         "texture",
         "graphics",
+        ""
+      ]
+    },
+    {
+      "slug": "text_templates",
+      "terms": [
+        "text templates",
+        "format",
+        "strings",
         ""
       ]
     },
@@ -1533,6 +1799,18 @@
       ]
     },
     {
+      "slug": "variant",
+      "terms": [
+        "variant type",
+        "Variant",
+        "untyped",
+        "any type",
+        "dynamic typing",
+        "null",
+        ""
+      ]
+    },
+    {
       "slug": "vector",
       "terms": [
         "vector",
@@ -1572,8 +1850,14 @@
       "terms": [
         "abstract base class (or virtual base class)",
         "abstract class",
-        "abstract function",
+        "abstract base class",
+        "virtual base class",
+        "base class",
+        "interface",
+        "@abstract",
         "abstract method",
+        "abstract function",
+        "abstract inner class",
         ""
       ]
     },
@@ -1581,6 +1865,21 @@
       "slug": "void_keyword",
       "terms": [
         "void (function)",
+        ""
+      ]
+    },
+    {
+      "slug": "warnings",
+      "terms": [
+        "warnings",
+        "error",
+        "warning",
+        "warning_ignore",
+        "NARROWING_CONVERSION",
+        "SHADOWED_VARIABLE",
+        "UNUSED_VARIABLE",
+        "UNUSED_PARAMETER",
+        "ignore warning",
         ""
       ]
     },
@@ -1596,6 +1895,6 @@
   ],
   "metadata": {
     "version": 1,
-    "generatedAt": "2026-11-11T17:32:22.215Z"
+    "generatedAt": "2026-12-13T11:22:55.486Z"
   }
 }
